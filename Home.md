@@ -28,6 +28,6 @@ Android Client - No idea. Have idea? Maybe Java and IntelliJ
 iPhone Client - Apple proprietary tools. RK bolte parbe  
 Mac Client - Apple proprietary tools. RK bolte parbe
 Version Control System - Github, this website. Get familiar with Git. It is different from VCS.    
-Documentation - Jehetu eta international matrar project, documentation is very necessary, jotoi durboddho hok na kano. Suggest any free project collaboration platform. Otherwise github e shoi  
+Documentation - Jehetu eta international matrar project, documentation is very necessary, jotoi durboddho hok na kano. Bitrix24 is a good thing to start with. Otherwise github e shoi  
 
   
