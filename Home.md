@@ -21,9 +21,13 @@ Android Client - for NR and IA
 iPhone Client - for RK and LY  
 Mac Client - for RK  
 
-# What are the tools/languages we are planning to use?
-Server - Java, because it has so many framework for creating basic restful api. IDE should be IntelliJ. Much better than Eclipse.  
-Windows Client - C#. because, pirated version pawa easier than C++ Builder  
+# What are the tools/languages/platform we are planning to use?
+Server - Java, because it has so many framework for creating basic restful api. IDE should be IntelliJ. Much better than Eclipse. Linux with Apache Tomcat should do.  
+Windows Client - C# with Visual Studio xxxx because, pirated version pawa easier than C++ Builder  
 Android Client - No idea. Have idea? Maybe Java and IntelliJ  
 iPhone Client - Apple proprietary tools. RK bolte parbe  
-Mac Client - Apple proprietary tools. RK bolte parbe  
+Mac Client - Apple proprietary tools. RK bolte parbe
+Version Control System - Github, this website. Get familiar with Git. It is different from VCS.    
+Documentation - Jehetu eta international matrar project, documentation is very necessary, jotoi durboddho hok na kano. Suggest any free project collaboration platform. Otherwise github e shoi  
+
+  
