@@ -1,13 +1,20 @@
-Welcome to the NK2KV wiki!
+Welcome to the GTDScrum wiki!
 
 # What is NK2KV?
-Nai Kaaj tow Khoi Vaaj. Amader jader onek shomoy, kicchu korar pai na kintu programming korte ichchha kore (milito vabe), tader jonno ei project.
+Nai Kaaj tow Khoi Vaaj. Amader jader onek shomoy, kicchu korar pai na kintu programming korte ichchha kore (milito vabe), tader jonno ei organization. Mathay valo buddhi uki dile akhoni shomoy
 
-# What will NK2KV produce?
-The plan is to produce an application similar to Evernote with a Kanban/Scrum board view. This will serve to implement GTD (Getting things done) and personal Kanban at the same time.
+# What is GTDScrum?
+The plan is to produce an application supporting GTD as well as Scrum methodoloy for personal productivity. The app should be something similar to Evernote with a Kanban/Scrum board view. Notes with tags (many many tags), thats the idea.
 
 # Who are the people in this project?
-NR - The entrepreneur, the conveyor, the end-user, the idea generator, the brilliant mind, the genius coder   
-IA - Noggonno sromik matro  
+NR -niloy573 - The entrepreneur, the conveyor, the end-user, the idea generator, the brilliant mind, the genius coder   
+IA -- Noggonno sromik matro  
 RK - GAS jukto gadget bisheshoggo  
 LY - Mohan tester  
+
+#What are the main component of GTDScrum?
+Server - A cloud based server, holding all the notes of all the users. Clients (apps) receive data from the server with RESTful API.
+Windows Client - A desktop client for GTDScrum. Gives GTD view as well as Scrum view of the notes.
+Android Client - for NR and IA
+iPhone Client - for RK and LY
+Mac Client - for RK
