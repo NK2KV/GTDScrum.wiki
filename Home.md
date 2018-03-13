@@ -24,6 +24,6 @@ Mac Client - for RK
 # What are the tools/languages we are planning to use?
 Server - Java, because it has so many framework for creating basic restful api. IDE should be IntelliJ. Much better than Eclipse.  
 Windows Client - C#. because, pirated version pawa easier than C++ Builder  
-Android Client - No idea. Have idea? Maybe Java and IntelliJ 
-iPhone Client - Apple proprietary tools. RK bolte parbe 
+Android Client - No idea. Have idea? Maybe Java and IntelliJ  
+iPhone Client - Apple proprietary tools. RK bolte parbe  
 Mac Client - Apple proprietary tools. RK bolte parbe  
