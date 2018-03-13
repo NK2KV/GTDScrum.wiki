@@ -12,9 +12,9 @@ IA -- Noggonno sromik matro
 RK - GAS jukto gadget bisheshoggo  
 LY - Mohan tester  
 
-#What are the main component of GTDScrum?
-Server - A cloud based server, holding all the notes of all the users. Clients (apps) receive data from the server with RESTful API.
-Windows Client - A desktop client for GTDScrum. Gives GTD view as well as Scrum view of the notes.
-Android Client - for NR and IA
-iPhone Client - for RK and LY
-Mac Client - for RK
+# What are the main component of GTDScrum?
+Server - A cloud based server, holding all the notes of all the users. Clients (apps) receive data from the server with RESTful API.  
+Windows Client - A desktop client for GTDScrum. Gives GTD view as well as Scrum view of the notes.  
+Android Client - for NR and IA  
+iPhone Client - for RK and LY  
+Mac Client - for RK  
