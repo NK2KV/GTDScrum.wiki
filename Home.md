@@ -22,12 +22,12 @@ iPhone Client - for RK and LY
 Mac Client - for RK  
 
 # What are the tools/languages/platform we are planning to use?
-Server - Java, because it has so many framework for creating basic restful api. IDE should be IntelliJ. Much better than Eclipse. Linux with Apache Tomcat should do. Second Options: RAD Studio 10  
-Windows Client - C# with Visual Studio xxxx because, pirated version pawa easier than C++ Builder. Second Option: RAD Studio 10  
+Server - Java on IntelliJ on Linux with Apache Tomcat  
+Windows Client - C# with Visual Studio community
 Android Client - Java on Eclipse/IntelliJ
 iPhone Client - Objective C on XCode
 Mac Client - Objective C on XCode
-Version Control System - Github, this website. Get familiar with Git. It is different from VCS.    
+Version Control System - Github. Get familiar with Git. It is different from VCS.    
 Documentation - Jehetu eta international matrar project, documentation is very necessary, jotoi durboddho hok na kano. Bitrix24 or Nuclino is a good solution to start with. Otherwise github e shoi  
 
   
