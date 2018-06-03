@@ -23,12 +23,12 @@ Mac Client - for RK
 
 # What are the tools/languages/platform we are planning to use?
 Server - Java on Eclipse/IntelliJ on Linux with Apache Tomcat  
-Web Client - Google Web Toolkit (has to be HTML 5 compatible)
-Windows Client - C# with Visual Studio community
-Android Client - Java on Eclipse/IntelliJ
-iPhone Client - Objective C on XCode
-Mac Client - Objective C on XCode
-Version Control System - Github. Get familiar with Git. It is different from VCS.    
+Web Client - Google Web Toolkit (has to be HTML 5 compatible)  
+Windows Client - C# with Visual Studio community  
+Android 6 Client - Java on Eclipse/IntelliJ  
+iPhone Client - Objective C on XCode  
+Mac Client - Objective C on XCode  
+Version Control System - Github. Get familiar with Git. It is different from VCS  
 Documentation - Jehetu eta international matrar project, documentation is very necessary, jotoi durboddho hok na kano. Bitrix24 or Nuclino is a good solution to start with. Otherwise github e shoi 
  
 
