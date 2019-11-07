@@ -24,8 +24,8 @@ Mac Client - for RK
 # What are the tools/languages/platform we are planning to use?
 Server - Java on Eclipse/IntelliJ on Linux with Apache Tomcat  
 Web Client - Google Web Toolkit (has to be HTML 5 compatible)  
-Windows Client - C# with Visual Studio community  
-Android 6 Client - Java on Eclipse/IntelliJ  
+Windows Client - Embarcadero C++ Buider Community Edition using SQLite database (C# with Visual Studio community - dont wanna learn so much)
+Android 6 Client - Embarcadero C++ Buider Community Edition using SQLite database  (Java on Eclipse/IntelliJ - dont wanna learn so much)
 iPhone Client - Objective C on XCode  
 Mac Client - Objective C on XCode  
 Version Control System - Github. Get familiar with Git. It is different from VCS  
